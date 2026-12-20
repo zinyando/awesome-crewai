@@ -11,6 +11,10 @@ A curated list of [CrewAI](https://www.crewai.com/) resources, tools, utilities,
 
 If you want to contribute to this list, then please create a PR with your addition.
 
+## Tools
+
+- [OpiCalc CrewAI tools](https://github.com/jjingofarouk/opicalc-api-examples/tree/main/crewai-example) — Drug reference search, interaction lookup and guideline search for CrewAI agents. Requires an OpiCalc API key.
+
 ## Official
 
 - [crewAI Github](https://github.com/crewAIInc/crewAI)
