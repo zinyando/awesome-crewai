@@ -1,4 +1,4 @@
-<p align="center">
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/17f509b7-5003-4c87-82bd-68ff73d56152" /><p align="center">
     <a href="https://www.crewai.com/" target="_blank">
         <img width="300" src="/img/crewai-logo.png" alt="CrewAI Logo">
     </a>
@@ -49,6 +49,7 @@ If you want to contribute to this list, then please create a PR with your additi
 ## Projects
 
 - [ProspectAI](https://github.com/moisesprat/ProspectAI) - A 6-agent CrewAI pipeline for sector portfolio research: market, technical, and fundamental analysts feed a draft strategist, then an adversarial critic stress-tests the thesis before a final strategist produces a revised report. Numeric calculations stay in deterministic tools (LLMs reason, tools compute) with Pydantic-typed contracts between agents. Live SSE-streamed demo at [prospect-ai.moisesprat.dev](https://prospect-ai.moisesprat.dev). MIT.
+- - [Agent Porter](https://github.com/affafghani98/Agent-porter) - Converts a CrewAI project's agents.yaml and tasks.yaml (or a Google ADK Agent Config) into an agent network and a static website anyone can chat with, scores how much of each agent came across, and exports back to CrewAI. Runs in the browser; files are never uploaded. Live at [agent-porter-site.vercel.app](https://agent-porter-site.vercel.app). Apache-2.0.
   
 ## Memory
 
