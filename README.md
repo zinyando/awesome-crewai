@@ -50,6 +50,7 @@ If you want to contribute to this list, then please create a PR with your additi
 
 - [ProspectAI](https://github.com/moisesprat/ProspectAI) - A 6-agent CrewAI pipeline for sector portfolio research: market, technical, and fundamental analysts feed a draft strategist, then an adversarial critic stress-tests the thesis before a final strategist produces a revised report. Numeric calculations stay in deterministic tools (LLMs reason, tools compute) with Pydantic-typed contracts between agents. Live SSE-streamed demo at [prospect-ai.moisesprat.dev](https://prospect-ai.moisesprat.dev). MIT.
 - [Agent Porter](https://github.com/affafghani98/Agent-porter) - Converts a CrewAI project's agents.yaml and tasks.yaml (or a Google ADK Agent Config) into an agent network and a static website anyone can chat with, scores how much of each agent came across, and exports back to CrewAI. Runs in the browser; files are never uploaded. Live at [agent-porter-site.vercel.app](https://agent-porter-site.vercel.app). Apache-2.0.
+- [Research Navigator](https://github.com/prdai/research-navigator) - A 5-agent CrewAI pipeline for research questions: checks relevance, plans the approach, generates search queries, retrieves data through web search and RAG, and summarizes the results.
   
 ## Memory
 
